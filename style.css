@@ -36,7 +36,7 @@ nav a[aria-current]{color:var(--pine);box-shadow:inset 0 -3px 0 var(--pine)}
 .poster h1{max-width:15em}
 .poster p{font-size:20px;max-width:35em;margin:16px 0 20px}
 .poster .btn.ghost{color:#12464f}
-.scene{display:block;width:100%;height:auto;margin-top:-30px}
+.scene{display:block;width:100%;height:auto;margin-top:-14px}
 .scene text{font:600 18px Barlow,sans-serif;fill:#14282c}
 .scene .sub{font-weight:400;font-size:16.5px}
 .teach{display:none}
@@ -100,7 +100,7 @@ footer a{color:#fff}footer p{margin:0 0 8px}
  .three,.two,footer .wrap{grid-template-columns:minmax(0,1fr)}
  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
  section{padding:42px 0}
- .scene{width:175%;margin:-10px 0 0 -48%}
+ .scene{width:175%;margin:0 0 -52px -34%}
  .scene .lab{display:none}
  .teach{display:block}
 }
