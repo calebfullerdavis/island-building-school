@@ -32,12 +32,14 @@ nav a:hover{text-decoration:underline}
 nav a[aria-current]{color:var(--pine);box-shadow:inset 0 -3px 0 var(--pine)}
 
 /* home poster: a daylight scene in both themes */
-.poster{background:linear-gradient(#bcd9dc,#dfe9e2 60%,#f4e4cd);color:#14282c;overflow:hidden}
+.poster{background:linear-gradient(100deg,#fdeccb,#e6f0e8 35%,#dbe9e6 55%,#f4dcc0 80%,#f2bf9c);color:#14282c;overflow:hidden}
 .poster .wrap{padding-top:44px}
 .poster h1{max-width:17em}
 .poster p{font-size:20px;max-width:35em;margin:16px 0 20px}
 .poster .btn.ghost{color:#12464f}
 .scene{display:block;width:100%;height:auto;margin-top:-14px}
+.scene.half1,.scene.half2{display:none}
+.scene text{font:600 17px Barlow,sans-serif;fill:#14282c}
 .scene text{font:600 18px Barlow,sans-serif;fill:#14282c}
 .scene .sub{font-weight:400;font-size:16.5px}
 .teach{display:none}
@@ -103,7 +105,10 @@ footer a{color:#fff}footer p{margin:0 0 8px}
  .three:not(.four),.two,footer .wrap{grid-template-columns:minmax(0,1fr)}
  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
  section{padding:42px 0}
- .scene{width:175%;margin:0 0 -52px -34%}
+ .poster{background:linear-gradient(#fdeccb,#e3efe9)}
+ .scene.wide{height:0;margin:0}
+ .scene.half1,.scene.half2{display:block;margin:0}
+ .scene.half2{background:linear-gradient(#f3c3a0,#fbe3c4)}
  .scene .lab{display:none}
  .teach{display:block}
 }
