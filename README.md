@@ -1,4 +1,4 @@
-# Island Trades School proposal
+# Island Building School proposal
 
 Website for a proposed trade school on Mount Desert Island, Maine. The school does not exist yet, and no organization named on the site has agreed to take part.
 
