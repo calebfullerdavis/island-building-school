@@ -118,6 +118,9 @@ footer a{color:#fff}footer p{margin:0 0 8px}
  .scene.half2{background:linear-gradient(#f3c3a0,#fbe3c4)}
  .scene .lab{display:none}
  .teach{display:block}
+ .teach .rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+ .teach .rows>div{align-content:start}
+ .teach .rows p{font-size:16px;line-height:1.35}
 }
 @media(max-width:600px){
  .four{grid-template-columns:minmax(0,1fr)}
