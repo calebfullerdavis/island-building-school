@@ -16,7 +16,7 @@ a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 section{padding:58px 0}
 section.alt{background:var(--sand)}
-section.teal{background:var(--teal);color:#e6f0ef}.teal h2,.teal h3{color:#fff}.teal .lede{color:#cfe0df}
+section.teal{background:var(--teal);color:#e6f0ef}.teal h2,.teal h3{color:#fff}.teal .lede{color:#cfe0df}.teal a{color:#f6c58a}
 .lede{font-size:20px;color:var(--muted);max-width:44em;margin-bottom:22px}
 .note{font-size:15px;color:var(--muted);margin-top:14px}
 
