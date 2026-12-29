@@ -74,6 +74,13 @@ li{margin-bottom:7px}li::marker{color:var(--redt)}
 .rows>div>b{font:700 23px/1.15 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--redt)}
 .rows p:last-child{margin:0}
 
+/* price gap */
+.gap{margin:16px 0}
+.gap>div{margin-top:12px;font-size:16px}
+.gap b{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:#fff;margin-right:6px}
+.gap i{display:block;height:16px;margin-top:6px;background:#9fd0d3;border-radius:0 3px 3px 0}
+.gap i.cost{background:#f6c58a}
+
 /* bars */
 .bars>div{display:grid;grid-template-columns:190px minmax(0,1fr) 92px;gap:14px;align-items:center;padding:7px 0}
 .bars .h{font-size:15px;color:var(--muted)}
